@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>루비 키위 - 자연이 선물한 붉은 보석</title>
+    <meta name="description" content="매혹적인 붉은 빛과 베리류의 달콤함을 머금은 프리미엄 루비 키위를 만나보세요.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">Ruby Kiwi</a>
+        <div class="nav-links">
+            <a href="#home">홈페이지</a>
+            <a href="#product">제품</a>
+            <a href="#story">스토리</a>
+            <a href="#contact">문의</a>
+            <div class="lang-switch">
+                <a href="#" class="active">KR</a>
+                <a href="index_en.html">EN</a>
+            </div>
+        </div>
+        <a href="#contact" class="cta-btn" style="padding: 0.7rem 1.5rem; font-size: 0.9rem;">주문하기</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">Premium Red Kiwi</span>
+            <h1>자연이 빚은 <span>루비빛</span><br>달콤한 유혹</h1>
+            <p>10년의 연구 끝에 탄생한 프리미엄 루비레드 키위. 일반 키위에서 느낄 수 없는 베리류의 풍미와 압도적인 당도를 경험하세요.</p>
+            <a href="#product" class="cta-btn">더 알아보기</a>
+        </div>
+        <div class="hero-image">
+            <img src="hero.png" alt="루비 키위 단면">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="product">
+        <div class="section-title">
+            <h2>Why Ruby Kiwi?</h2>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">💎</div>
+                <h3>보석 같은 붉은 과육</h3>
+                <p>천연 안토시아닌이 함유되어 루비처럼 선명한 붉은 빛을 띠며 눈과 입을 동시에 즐겁게 합니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍓</div>
+                <h3>베리류의 달콤함</h3>
+                <p>신맛은 줄이고 당도는 높였습니다. 한 입 베어 물면 숲속의 베리를 먹는 듯한 풍부한 향이 퍼집니다.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌿</div>
+                <h3>항산화 에너지</h3>
+                <p>비타민 C와 E, 그리고 강력한 항산화 성분인 안토시아닌이 풍부하여 활력 넘치는 하루를 선사합니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="story-image">
+            <img src="lifestyle.png" alt="루비 키위 라이프스타일">
+        </div>
+        <div class="story-content">
+            <span class="hero-tag">Our Story</span>
+            <h2>자연 그대로의 순수함</h2>
+            <p>루비 키위는 유전자 조작 없이 100% 자연 교배를 통해 탄생했습니다. 뉴질랜드의 맑은 공기와 햇살을 머금고 자라나 우리 식탁까지 전달됩니다.</p>
+            <p style="margin-top: 1rem;">껍질이 얇고 과육이 부드러워 입안에서 녹아내리는 특별한 식감을 지금 바로 경험해보세요.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <h2 style="color: white;">함께하기</h2>
+            <p style="color: rgba(255,255,255,0.7);">루비 키위의 특별함을 가장 먼저 경험하고 싶으신가요?</p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="성함" required>
+            <input type="email" placeholder="이메일 주소" required>
+            <button type="submit" class="cta-btn" style="border: none; cursor: pointer; width: 100%;">소식 받기</button>
+        </form>
+    </section>
+
+    <footer style="padding: 3rem; text-align: center; background: #f4f4f4;">
+        <p>&copy; 2026 Ruby Kiwi Premium. All rights reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
